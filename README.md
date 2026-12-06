@@ -98,11 +98,11 @@
 ## 最近博客更新
 
 <!-- BLOG-POST-LIST:START -->
+- [Dan Koe - How to Fix Your Entire Life in 1 Day](https://acha.xx.kg/2026/12/07/Dan-Koe-How-to-Fix-Your-Entire-Life-in-1-Day/)
 - [哈基米将永远是我心中的第一AI](https://acha.xx.kg/2026/12/04/%E5%93%88%E5%9F%BA%E7%B1%B3%E5%B0%86%E6%B0%B8%E8%BF%9C%E6%98%AF%E6%88%91%E5%BF%83%E4%B8%AD%E7%9A%84%E7%AC%AC%E4%B8%80AI/)
 - [我有一个特别好的女朋友](https://acha.xx.kg/2026/05/16/%E6%88%91%E6%9C%89%E4%B8%80%E4%B8%AA%E7%89%B9%E5%88%AB%E5%A5%BD%E7%9A%84%E5%A5%B3%E6%9C%8B%E5%8F%8B/)
 - [数模A题小记：把校园圈项目先跑起来！](https://acha.xx.kg/2026/05/16/%E6%95%B0%E6%A8%A1A%E9%A2%98%E5%B0%8F%E8%AE%B0-%E6%8A%8A%E6%A0%A1%E5%9B%AD%E5%9C%88%E9%A1%B9%E7%9B%AE%E5%85%88%E8%B7%91%E8%B5%B7%E6%9D%A5/)
 - [让Tinyhttpd跑起我的个人博客](https://acha.xx.kg/2026/05/16/%E8%AE%A9Tinyhttpd%E8%B7%91%E8%B5%B7%E6%88%91%E7%9A%84%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2/)
-- [提示词要不要讲礼貌：大创项目小记](https://acha.xx.kg/2026/05/16/%E6%8F%90%E7%A4%BA%E8%AF%8D%E8%A6%81%E4%B8%8D%E8%A6%81%E8%AE%B2%E7%A4%BC%E8%B2%8C%EF%BC%9A%E5%A4%A7%E5%88%9B%E9%A1%B9%E7%9B%AE%E5%B0%8F%E8%AE%B0/)
 <!-- BLOG-POST-LIST:END -->
 
 ## 这周代码时间扔哪去了
